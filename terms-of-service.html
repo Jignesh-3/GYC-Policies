@@ -51,28 +51,491 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
-  <header class="bg-white border-b border-slate-200">
+  <!-- Top Navigation -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-2 font-bold text-slate-900">
-        <span>GetYouCollab</span>
-        <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-[#1749E8]">Trust Center</span>
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo.png" alt="GYC Logo" class="h-8 w-8 rounded-lg object-contain" onerror="this.style.display='none'" />
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-slate-900 tracking-tight text-base">GetYouCollab</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-[#1749E8] border border-blue-100">
+            Trust Center
+          </span>
+        </div>
       </a>
-      <a href="index.html" class="text-xs font-semibold text-[#1749E8] hover:underline">&larr; All Policies</a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/privacy-policy" class="text-[#1749E8] font-semibold">Privacy</a>
+        <a href="/security-policy" class="hover:text-[#1749E8] transition">Security</a>
+        <a href="/terms-of-service" class="hover:text-[#1749E8] transition">Terms</a>
+        <a href="/subscription-policy" class="hover:text-[#1749E8] transition">Subscription</a>
+      </nav>
     </div>
   </header>
 
-  <main class="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-12">
-    <div class="bg-white rounded-2xl border border-slate-200 p-8">
-      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-[#1749E8]">Publishing Soon</span>
-      <h1 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">Terms of Service Policy</h1>
-      <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-        The full version of this document is currently undergoing final legal formatting. For immediate inquiries, please review our <a href="privacy-policy.html" class="text-[#1749E8] font-medium hover:underline">Privacy Policy</a> or contact <a href="mailto:support@getyoucollab.com" class="text-[#1749E8] font-medium hover:underline">support@getyoucollab.com</a>.
+  <!-- Page Header -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <a href="index.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1749E8] hover:underline mb-4">
+        <span>&larr;</span>
+        <span>Back to Trust Center</span>
+      </a>
+      <div class="flex flex-wrap items-center gap-3 mb-3">
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
+          Effective Date: December 2026
+        </span>
+        <span class="text-xs text-slate-500">
+          Last Updated: December 7, 2026
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+        Terms of Service Policy
+      </h1>
+      <p class="mt-3 text-base text-slate-600 max-w-2xl leading-relaxed">
+        This Privacy Policy explains how GetYouCollab (&ldquo;GYC&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, shares, and protects information across our CRM platform, affiliate tracking links, and connected messaging integrations.
       </p>
+    </div>
+  </section>
+
+  <!-- Main Content + Sticky Sidebar -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Sticky Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-4 sticky top-24 bg-white rounded-2xl border border-slate-200 p-5">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">On This Page</p>
+        <ul class="space-y-2.5 text-sm font-medium text-slate-600">
+          <li><a href="#section-1" class="hover:text-[#1749E8] transition block">1. INTRODUCTION &amp; ACCEPTANCE</a></li>
+          <li><a href="#section-2" class="hover:text-[#1749E8] transition block">2. ABOUT GETYOUCOLLAB</a></li>
+          <li><a href="#section-3" class="hover:text-[#1749E8] transition block">3. ELIGIBILITY</a></li>
+          <li><a href="#section-4" class="hover:text-[#1749E8] transition block">4. USER CATEGORIES &amp; ACCOUNTS</a></li>
+          <li><a href="#section-5" class="hover:text-[#1749E8] transition block">5. REGISTRATION, VERIFICATION &amp; ACCOUNT APPROVAL</a></li>
+          <li><a href="#section-6" class="hover:text-[#1749E8] transition block">6. GYC SERVICES &amp; PLATFORM AVAILABILITY</a></li>
+          <li><a href="#section-7" class="hover:text-[#1749E8] transition block">7. BRAND SERVICES &amp; RESPONSIBILITIES</a></li>
+          <li><a href="#section-8" class="hover:text-[#1749E8] transition block">8. CREATOR SERVICES &amp; RESPONSIBILITIES</a></li>
+          <li><a href="#section-9" class="hover:text-[#1749E8] transition block">9. CAMPAIGNS, COLLABORATIONS &amp; CREATOR SELECTION</a></li>
+          <li><a href="#section-10" class="hover:text-[#1749E8] transition block">10. CRM &amp; PRS SUBSCRIPTION SERVICES</a></li>
+          <li><a href="#section-11" class="hover:text-[#1749E8] transition block">11. SUBSCRIPTIONS, FEES &amp; PAYMENTS</a></li>
+          <li><a href="#section-12" class="hover:text-[#1749E8] transition block">12. CANCELLATION, REFUNDS &amp; SUBSCRIPTION TERMINATION</a></li>
+          <li><a href="#section-13" class="hover:text-[#1749E8] transition block">13. AFFILIATE LINKS, TRACKING &amp; PERFORMANCE ATTRIBUTION</a></li>
+          <li><a href="#section-14" class="hover:text-[#1749E8] transition block">14. E-COMMERCE WEBSITE DEVELOPMENT SERVICES</a></li>
+          <li><a href="#section-15" class="hover:text-[#1749E8] transition block">15. THIRD-PARTY PLATFORMS &amp; INTEGRATIONS</a></li>
+          <li><a href="#section-16" class="hover:text-[#1749E8] transition block">16. USER CONTENT &amp; INTELLECTUAL PROPERTY</a></li>
+          <li><a href="#section-17" class="hover:text-[#1749E8] transition block">17. PROHIBITED ACTIVITIES</a></li>
+          <li><a href="#section-18" class="hover:text-[#1749E8] transition block">18. CONFIDENTIALITY</a></li>
+          <li><a href="#section-19" class="hover:text-[#1749E8] transition block">19. PRIVACY &amp; PERSONAL DATA</a></li>
+          <li><a href="#section-20" class="hover:text-[#1749E8] transition block">20. COMMUNICATIONS &amp; NOTIFICATIONS</a></li>
+          <li><a href="#section-21" class="hover:text-[#1749E8] transition block">21. DISCLAIMERS &amp; NO GUARANTEE OF RESULTS</a></li>
+          <li><a href="#section-22" class="hover:text-[#1749E8] transition block">22. THIRD-PARTY CONTENT &amp; USER DISPUTES</a></li>
+          <li><a href="#section-23" class="hover:text-[#1749E8] transition block">23. SUSPENSION &amp; TERMINATION</a></li>
+          <li><a href="#section-24" class="hover:text-[#1749E8] transition block">24. LIMITATION OF LIABILITY</a></li>
+          <li><a href="#section-25" class="hover:text-[#1749E8] transition block">25. INDEMNITY</a></li>
+          <li><a href="#section-26" class="hover:text-[#1749E8] transition block">26. FORCE MAJEURE</a></li>
+          <li><a href="#section-27" class="hover:text-[#1749E8] transition block">27. CHANGES TO THESE TERMS</a></li>
+          <li><a href="#section-28" class="hover:text-[#1749E8] transition block">28. GOVERNING LAW &amp; JURISDICTION</a></li>
+          <li><a href="#section-29" class="hover:text-[#1749E8] transition block">29. SEVERABILITY</a></li>
+          <li><a href="#section-30" class="hover:text-[#1749E8] transition block">30. NO WAIVER</a></li>
+          <li><a href="#section-31" class="hover:text-[#1749E8] transition block">31. ENTIRE AGREEMENT &amp; SERVICE-SPECIFIC DOCUMENTS</a></li>
+          <li><a href="#section-32" class="hover:text-[#1749E8] transition block">32. CONTACT &amp; GRIEVANCE REDRESSAL</a></li>
+        </ul>
+      </aside>
+
+      <!-- Policy Document Body  -->
+      <article class="lg:col-span-8 bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 policy-prose">
+
+        <!-- SECTION 1 -->
+        <h2 id="section-1">1. INTRODUCTION AND ACCEPTANCE</h2>
+        <p>Welcome to GetYouCollab (“GYC”, “we”, “us”, or “our”).</p>
+        <p>These Terms of Service (“Terms”) govern access to and use of the GYC website, digital platforms, portals, software, tools, communication channels and services.</p>
+        <p>GYC operates primarily as an influencer and brand marketing agency, connecting brands with creators and providing campaign management, marketing services, and subscription-based business tools, including Customer Relationship Management (“CRM”) and Performance Reporting System (“PRS”) services.</p>
+        <p>By accessing our website, creating an account, registering as a brand or creator, purchasing a subscription, participating in a campaign, or using any GYC service, you agree to these Terms and the policies referenced in them.</p>
+        <p>If you do not agree with these Terms, you must not access or use the relevant GYC services.</p>
+        <p>If you accept these Terms on behalf of a company, brand, agency or other organisation, you confirm that you are authorised to bind that organisation.</p>
+
+
+        <!-- SECTION 2 -->
+        <h2 id="section-2">2. ABOUT GETYOUCOLLAB</h2>
+        <p>GetYouCollab provides services that may include:</p>
+        <ul>
+            <li>Influencer and creator marketing services.</li>
+            <li>Brand campaign planning, coordination and management.</li>
+            <li>Brand and creator discovery and collaboration facilitation.</li>
+            <li>CRM subscription services for brands.</li>
+            <li>PRS subscription services for brands.</li>
+            <li>Campaign performance reporting and analytics.</li>
+            <li>Creator campaign participation and performance information.</li>
+            <li>Communication and coordination tools.</li>
+            <li>Brand e-commerce website design, development and maintenance services.</li>
+            <li>Other related digital, marketing and technology services introduced by GYC from time to time.</li>
+        </ul>
+        <p>GYC is not itself a retailer or seller of products offered by brands through their independent websites or business channels.</p>
+        <p>GYC's e-commerce website development service is a separate technology service provided to brands. The relevant brand remains responsible for its own products, inventory, pricing, customer transactions, fulfilment and customer service unless a separate written agreement expressly provides otherwise.</p>
+
+        <!-- SECTION 3 -->
+        <h2 id="section-3">3. ELIGIBILITY</h2>
+        <p>You may use GYC services only if:</p>
+        <ul>
+            <li>You are legally capable of entering into a binding agreement under applicable law.</li>
+            <li>You provide accurate and complete registration information.</li>
+            <li>You use the services for lawful business or personal purposes.</li>
+            <li>You comply with these Terms and applicable laws.</li>
+        </ul>
+        <p>Brand representatives must have authority to register and act on behalf of the relevant business.
+        Creators must provide genuine and accurate information about their identity, social media accounts, audience and other details requested during onboarding.</p>
+        <p>Users below 18 years of age must not independently register or participate in paid campaigns unless GYC expressly permits participation with legally valid parent or guardian involvement and all applicable legal requirements are satisfied.
+        GYC may refuse, suspend or restrict access where eligibility or identity cannot be reasonably verified.</p>
+
+        <!-- SECTION 4 -->
+        <h2 id="section-4">4. USER CATEGORIES AND ACCOUNTS</h2>
+        <p>GYC may provide different account types and interfaces, including:</p>
+        <p><strong>4.1 Brand Accounts</strong></p>
+        <p>Brand accounts may access applicable features such as:</p>
+        <ul>
+            <li>Brand profile and business information.</li>
+            <li>CRM tools and related business records.</li>
+            <li>PRS campaign performance information.</li>
+            <li>Campaign creation, management and reporting features.</li>
+            <li>Creator discovery and campaign coordination.</li>
+            <li>Subscription and billing information.</li>
+            <li>Other brand-specific features made available by GYC.</li>
+        </ul>
+
+        <p><strong>4.2 Creator Accounts</strong></p>
+        <p>Creator accounts may access applicable features such as:</p>
+        <ul>
+            <li>Creator profile and portfolio.</li>
+            <li>Campaign opportunities and invitations.</li>
+            <li>Campaign participation information.</li>
+            <li>Assigned deliverables and campaign requirements.</li>
+            <li>Creator-specific performance information.</li>
+            <li>Affiliate or campaign links where applicable.</li>
+            <li>Campaign-related communications.</li>
+        </ul>
+            <p>Creator accounts must not be used to access another creator's private account or a brand's restricted dashboard.</p>
+
+            <p><strong>4.3 GYC Administrative Accounts</strong></p>
+            <p>GYC may maintain internal administrative accounts for its employees, authorised representatives and service providers.
+            Internal administrative access is separate from the paid brand subscription offering and is not a service that users can purchase.</p>
+            
+            <p><strong>4.4 Account Accuracy</strong></p>
+            <p>You agree to:</p>
+            <ul>
+                <li>Provide accurate, current and complete information.</li>
+                <li>Keep your account details updated.</li>
+                <li>Protect your login credentials.</li>
+                <li>Notify GYC promptly of suspected unauthorised access.</li>
+                <li>Avoid sharing accounts or credentials without written authorisation.</li>
+                <li>Use only accounts and permissions assigned to you.</li>
+            </ul>
+            <p>You are responsible for activities carried out through your account, except where applicable law provides otherwise.</p>
+
+        <!-- SECTION 5 -->
+        <h2 id="section-5">5. REGISTRATION, VERIFICATION AND ACCOUNT APPROVAL</h2>
+        <p>Registration does not automatically guarantee account approval, campaign participation, creator selection, brand onboarding or access to every feature.</p>
+        <p>GYC may request documents or information to verify:</p>
+        <ul>
+            <li>Brand or business identity.</li>
+            <li>Authorised representatives.</li>
+            <li>Creator identity and social media profiles.</li>
+            <li>Contact information.</li>
+            <li>Payment or billing details.</li>
+            <li>Compliance with campaign requirements.</li>
+        </ul>
+        <p>GYC may reject incomplete, misleading, suspicious or unverifiable registrations.
+        You must not impersonate another individual or business, submit forged documents, manipulate profile information or falsely represent your social media reach, engagement or performance.</p>
+
+        <!-- SECTION 6 -->
+        <h2 id="section-6">6. GYC SERVICES AND PLATFORM AVAILABILITY</h2>
+        <p>GYC may provide services through its website, portals, applications, integrations, communication systems or other digital channels.
+        The features and functionality available to you may depend on your account type, subscription plan, campaign agreement, permissions and the services currently offered.</p>
+        <p>GYC may:</p>
+        <ul>
+            <li>Introduce new features.</li>
+            <li>Modify existing features.</li>
+            <li>Improve, suspend or discontinue features.</li>
+            <li>Restrict access for maintenance, security or operational reasons.</li>
+            <li>Change technical requirements or supported integrations.</li>
+        </ul>
+        <p>Where reasonably practicable, GYC will provide notice of material changes that significantly affect an active paid service.
+        GYC does not guarantee uninterrupted, error-free or continuous availability of the website or platform.</p>
+
+        <!-- SECTION 7 -->
+        <h2 id="section-7">7. BRAND SERVICES AND RESPONSIBILITIES</h2>
+        <p>Brands using GYC agree to:</p>
+        <ul>
+            <li>Provide accurate business, product and campaign information.</li>
+            <li>Ensure that products, services, claims, offers and promotional materials are lawful.</li>
+            <li>Provide campaign briefs, timelines, budgets and deliverable requirements clearly.</li>
+            <li>Ensure that supplied product information and advertising claims are accurate and substantiated.</li>
+            <li>Honour agreed campaign payments and other financial commitments.</li>
+            <li>Provide products, samples, promotional materials or access required for an agreed campaign.</li>
+            <li>Communicate campaign changes, delays or cancellations promptly.</li>
+            <li>Respect creator rights and agreed usage restrictions.</li>
+            <li>Obtain all necessary rights and permissions for materials supplied to GYC.</li>
+            <li>Avoid discriminatory, deceptive, unlawful or misleading campaign requirements.</li>
+        </ul>
+        <p>Brands are responsible for the accuracy of their product descriptions, pricing, availability, warranties, delivery commitments and customer-facing promises.
+        Unless separately agreed in writing, GYC does not manufacture, own, sell, warehouse, ship or fulfil brand products.</p>
+
+        <!-- SECTION 8 -->
+        <h2 id="section-8">8. CREATOR SERVICES AND RESPONSIBILITIES</h2>
+        <p>Creators using GYC agree to:</p>
+        <ul>
+            <li>Provide genuine identity and profile information.</li>
+            <li>Maintain accurate social media account details.</li>
+            <li>Participate only in campaigns they have accepted.</li>
+            <li>Follow agreed campaign briefs, deadlines and deliverables.</li>
+            <li>Create original or properly licensed content.</li>
+            <li>Avoid fake followers, artificial engagement, fraudulent traffic or manipulated performance data.</li>
+            <li>Disclose paid partnerships, sponsorships, gifted products and other material connections as required by applicable law and platform policies.</li>
+            <li>Avoid unlawful, misleading, defamatory or deceptive promotional claims.</li>
+            <li>Obtain permission for third-party music, footage, images, trademarks or other protected material used in content.</li>
+            <li>Communicate delays, conflicts or inability to complete deliverables promptly.</li>
+            <li>Comply with applicable advertising standards and platform policies.</li>
+        </ul>
+        <p>Creators must not purchase engagement, use bots, misrepresent audience demographics or manipulate campaign links or reporting systems.</p>
+        <p>GYC may request reasonable evidence of campaign completion or performance where required for campaign administration.</p>
+
+
+        <!-- SECTION 9 -->
+        <h2 id="section-9">9. CAMPAIGNS, COLLABORATIONS AND CREATOR SELECTION</h2>
+        <p>GYC may facilitate campaigns between brands and creators.</p>
+        <p>Campaign opportunities may be communicated through the GYC platform, email, WhatsApp, social media or other authorised channels.</p>
+        <p>Unless a separate written agreement states otherwise:</p>
+        <ul>
+            <li>Campaign participation is subject to brand approval and creator acceptance.</li>
+            <li>A campaign invitation does not guarantee selection.</li>
+            <li>GYC does not guarantee that a brand will receive a particular number of applications, creators, views, leads, sales or conversions.</li>
+            <li>GYC does not guarantee that a creator will receive campaign opportunities or income.</li>
+            <li>Campaign deliverables, timelines, compensation, revisions, usage rights and cancellation terms should be confirmed in the applicable campaign brief or written agreement.</li>
+        </ul>
+        <p>Once a campaign is accepted, the participating parties must comply with the agreed campaign terms.</p>
+        <p>Any campaign-specific agreement, insertion order, statement of work or written confirmation may supplement these Terms. In the event of a conflict, the specific campaign agreement will govern that campaign to the extent of the conflict.</p>
+
+        <!-- SECTION 10 -->
+        <h2 id="section-10">10. CRM AND PRS SUBSCRIPTION SERVICES</h2>
+        <p>GYC may provide CRM and PRS services to brands under monthly, annual or other subscription arrangements.</p>
+        <p><strong>10.1 CRM</strong></p>
+        <p>Depending on the subscribed plan, CRM may provide tools for maintaining and managing relevant business and campaign records, including sales-related information, shipment status, promotional items, revenue distribution and other supported records.</p>
+
+        <p><strong>10.2 PRS</strong></p>
+        <p>Depending on the subscribed plan, PRS may provide campaign and creator performance information, campaign-level reporting, creator-level performance views, campaign sales information and related analytics.</p>
+
+        <p><strong>10.3 Data and Reporting Accuracy</strong></p>
+        <p>CRM and PRS features may rely on information entered by brands, creators, GYC personnel, third-party platforms, integrations or other data sources.
+        GYC will use reasonable efforts to present available information accurately, but does not guarantee that all data will be complete, current, uninterrupted or error-free.</p>
+        <p>Reports and analytics are provided as operational information. They should not be treated as an independent guarantee of financial results, future performance or business outcomes.
+        Brands remain responsible for reviewing their records and reporting discrepancies promptly.</p>
+
+        <p><strong>10.4 Access Restrictions</strong></p>
+        <p>Subscription access is limited to the features, users, usage limits and duration specified in the relevant plan or order.
+        Users must not attempt to access another brand's or creator's restricted information.</p>
+
+        
+        <!-- SECTION 11 -->
+        <h2 id="section-11">11. SUBSCRIPTIONS, FEES AND PAYMENTS</h2>
+        <p>Paid GYC services may include CRM subscriptions, PRS subscriptions, combined subscriptions, campaign management fees and other separately agreed services.</p>
+        <p>The following apply:</p>
+        <ul>
+            <li>Applicable fees will be communicated before purchase or acceptance.</li>
+            <li>Taxes, including GST where applicable, may be charged in addition to stated prices.</li>
+            <li>Payment must be made through the payment methods authorised by GYC.</li>
+            <li>Subscription renewal, duration and billing frequency will be disclosed during purchase.</li>
+            <li>Automatic recurring payments will apply only where the user has provided the required authorisation.</li>
+            <li>Users must review the separate Subscription, Cancellation and Refund Policy before purchasing.</li>
+            <li>Unpaid invoices may result in restricted or suspended access.</li>
+        </ul>
+        <p>Campaign fees, creator compensation, commissions and other commercial arrangements will be governed by the relevant campaign agreement or written confirmation.
+        The creator portal is offered free of charge unless GYC expressly introduces a paid feature with prior disclosure and acceptance.</p>
+        <p>Internal GYC administrative tools are not offered as a paid subscription to external users.</p>
+
+
+        <!-- SECTION 12 -->
+        <h2 id="section-12">12. CANCELLATION, REFUNDS AND SUBSCRIPTION TERMINATION</h2>
+        <p>Subscription cancellation, renewal, refund eligibility, failed payments, duplicate payments and applicable timelines are governed by GYC's separate Subscription, Cancellation and Refund Policy and the relevant purchase terms.</p>
+        <p>Campaign cancellations, creator compensation, advance payments and project milestones will be governed by the relevant written campaign or service agreement.</p>
+        <p>Nothing in these Terms is intended to exclude any refund, remedy or consumer right that cannot legally be excluded under applicable law.</p>
+      
+        <!-- SECTION 13 -->
+        <h2 id="section-13">13. AFFILIATE LINKS, TRACKING AND PERFORMANCE ATTRIBUTION</h2>
+        <p>Where applicable, GYC may provide campaign-specific creator links, referral links, tracking identifiers or similar tools to attribute campaign activity.</p>
+        <p>Such tools may be used to report activity such as clicks, referrals, orders or sales, depending on the campaign configuration and available data.</p>
+        <p>You acknowledge that:</p>
+        <ul>
+            <li>Tracking may depend on third-party systems, cookies, browser settings, platform APIs and attribution windows.</li>
+            <li>Not every transaction or interaction may be successfully recorded.</li>
+            <li>Attribution may differ between platforms or reporting systems.</li>
+            <li>GYC does not guarantee that all clicks, leads or sales will be attributed.</li>
+            <li>Users must not manipulate, generate fraudulent traffic or interfere with tracking systems.</li>
+        </ul>
+        <p>Any commission, revenue share or performance-based compensation will be determined by the applicable campaign or commercial agreement.</p>
+
+
+        <!-- SECTION 14 -->
+        <h2 id="section-14">14. E-COMMERCE WEBSITE DEVELOPMENT SERVICES</h2>
+        <p>GYC may provide website design, development, deployment assistance, maintenance or related technology services to brands.</p>
+        <p>These services are separate from GYC's influencer marketing and CRM/PRS subscriptions.</p>
+        <p>Unless a separate written agreement states otherwise:</p>
+        <ul>
+            <li>The brand remains the owner and operator of its products and commercial business.</li>
+            <li>Hosting ownership and hosting arrangements will be as agreed in the project contract.</li>
+            <li>Source-code ownership and licensing will be governed by the relevant project agreement.</li>
+            <li>GYC's maintenance responsibilities will be limited to the agreed scope.</li>
+            <li>Custom development requirements, integrations, timelines and deliverables will be specified separately.</li>
+            <li>The brand is responsible for product information, pricing, inventory, payment arrangements, fulfilment, returns and customer support.</li>
+            <li>Third-party hosting, payment gateways, plugins, APIs and other services may be subject to their own terms and charges.</li>
+        </ul>
+        <p>GYC does not become the seller of products displayed on a brand's independently operated website merely because GYC developed or maintains that website.</p>
+
+        <!-- SECTION 15 -->
+        <h2 id="section-15">15. THIRD-PARTY PLATFORMS AND INTEGRATIONS</h2>
+        <p>GYC may integrate with or use third-party services, including:</p>
+        <ul>
+            <li>WhatsApp Business Platform/API.</li>
+            <li>Instagram Graph API.</li>
+            <li>Facebook Graph API.</li>
+            <li>Social media platforms.</li>
+            <li>Payment gateways.</li>
+            <li>Hosting and cloud infrastructure providers.</li>
+            <li>Analytics, email and communication services.</li>
+            <li>Other third-party tools and APIs.</li>
+        </ul>
+        <p>Your use of such services may be subject to the relevant third-party terms, privacy policies and platform rules.</p>
+        <p>GYC does not own or control third-party platforms and is not responsible for their independent availability, policies, decisions, outages, restrictions, account suspensions or changes to API access.
+        You authorise GYC to use the permissions and information you expressly provide or authorise for the relevant integration and service.</p>
+        <p>You must not provide credentials, permissions or access that you are not authorised to share.
+        Where a third-party platform withdraws, restricts or changes an integration, certain GYC features may become unavailable or operate differently.</p>
+
+        <!-- SECTION 16 -->
+        <h2 id="section-16">16. USER CONTENT AND INTELLECTUAL PROPERTY</h2>
+        <p><strong>16.1 User Content Ownership</strong></p>
+        <p>Users generally retain ownership of content, materials, photographs, videos, logos, trademarks, campaign assets and other intellectual property they create or lawfully provide.
+        Nothing in these Terms automatically transfers ownership of a creator's content or a brand's intellectual property to GYC.</p>
+        
+        <p><strong>16.2 Limited Licence to GYC</strong></p>
+        <p>By submitting or uploading content to GYC, you grant GYC a limited, non-exclusive, royalty-free licence to host, store, reproduce, display, transmit and process that content only to the extent reasonably necessary to:</p>
+        <ul>
+            <li>Operate the relevant GYC service.</li>
+            <li>Display profiles, portfolios or campaign materials to authorised users.</li>
+            <li>Facilitate and administer campaigns.</li>
+            <li>Generate relevant reports.</li>
+            <li>Provide customer support.</li>
+            <li>Maintain platform security and functionality.</li>
+        </ul>
+        <p>This licence does not give GYC unrestricted commercial rights to use creator content or brand assets for unrelated advertising.
+        Any broader promotional, advertising, paid-media, editing, sublicensing or commercial usage must be supported by separate permission or a written agreement.</p>
+
+        <p><strong>16.3 Campaign Content Rights</strong></p>
+        <p>Ownership, usage duration, territory, platforms, editing rights, paid advertising rights, exclusivity and other usage permissions for campaign content must be agreed in the applicable campaign agreement or written brief.
+        Creators and brands must not assume that campaign participation automatically transfers all intellectual property rights.</p>
+
+        <p><strong>16.4 GYC Intellectual Property</strong></p>
+        <p>The GYC name, logo, website design, software, platform interface, original content, branding, documentation and other GYC-owned materials are protected by applicable intellectual property laws.
+        You may not copy, reproduce, modify, distribute, reverse engineer, commercially exploit or create derivative works from GYC-owned materials without prior written permission, except where permitted by law.</p>
+
+
+        <!-- SECTION 17 -->
+        <h2 id="section-17">17. PROHIBITED ACTIVITIES</h2>
+        <p>You must not use GYC services to:</p>
+        <ul>
+            <li>Violate any applicable law or regulation.</li>
+            <li>Commit fraud, impersonation or identity theft.</li>
+            <li>Upload malicious code, viruses or harmful files.</li>
+            <li>Access accounts, systems or information without permission.</li>
+            <li>Circumvent access controls or security measures.</li>
+            <li>Scrape, extract or harvest platform data without written authorisation.</li>
+            <li>Manipulate analytics, campaign reporting, tracking links or engagement.</li>
+            <li>Upload defamatory, unlawful, obscene or infringing content.</li>
+            <li>Misuse another user's personal information.</li>
+            <li>Send spam or unauthorised bulk communications.</li>
+            <li>Harass, threaten, exploit or discriminate against another user.</li>
+            <li>Interfere with platform performance or security.</li>
+            <li>Misrepresent affiliation with GYC or another business.</li>
+            <li>Use GYC to facilitate deceptive advertising or unlawful commercial activity.</li>
+        </ul>
+        <p>GYC may investigate suspected violations and take appropriate action.</p>
+
+        <!-- SECTION 18 -->
+        <h2 id="section-18">18. CONFIDENTIALITY</h2>
+        <p>Users may receive confidential information relating to brands, creators, campaigns, pricing, commercial arrangements, strategies, analytics, business operations or other users.</p>
+        <p>You agree to:</p>
+        <ul>
+            <li>Use confidential information only for the purpose for which it was disclosed.</li>
+            <li>Not disclose it to unauthorised persons.</li>
+            <li>Take reasonable steps to protect it.</li>
+            <li>Not use it for competing, fraudulent or unrelated purposes.</li>
+            <li>Return, delete or stop using it when required, subject to applicable legal obligations.</li>
+        </ul>
+        <p>Confidentiality obligations do not apply to information that is lawfully public, independently developed without use of confidential information, or required to be disclosed by law.</p>
+        <p>Where a separate non-disclosure agreement applies, that agreement will also govern the relevant confidential information.</p>
+
+        <!-- SECTION 19 -->
+        <h2 id="section-19">19. PRIVACY AND PERSONAL DATA</h2>
+        <p>GYC's collection, use, storage, processing, sharing and deletion of personal information are described in its separate Privacy Policy and applicable data protection notices.</p>
+        <p>By using GYC services, you acknowledge that personal information may be processed for purposes such as:</p>
+        <ul>
+            <li>Account creation and verification.</li>
+            <li>Service delivery and platform operation.</li>
+            <li>Campaign coordination.</li>
+            <li>Subscription and payment administration.</li>
+            <li>CRM and PRS functionality.</li>
+            <li>Customer support and grievance handling.</li>
+            <li>Security, fraud prevention and legal compliance.</li>
+            <li>Communications through authorised channels and integrations.</li>
+        </ul>
+        <p>GYC will process personal information in accordance with its Privacy Policy and applicable legal requirements.</p>
+        <p>Users should not upload personal information about another individual unless they have a lawful basis and any required permissions or notices.
+        Requests concerning personal data, including deletion requests, may be submitted using the contact details and procedure specified in GYC's Privacy Policy and User Data Deletion instructions.</p>
+
+        <!-- SECTION 20 -->
+        <h2 id="section-20">20. COMMUNICATIONS AND NOTIFICATIONS</h2>
+        <p>GYC may communicate with users through email, telephone, website notifications, SMS, WhatsApp, platform notifications or other contact channels provided by the user.</p>
+        <p>Service-related communications may include:</p>
+        <ul>
+            <li>Account verification.</li>
+            <li>Campaign invitations and updates.</li>
+            <li>Subscription and billing notices.</li>
+            <li>Security alerts.</li>
+            <li>Customer support responses.</li>
+            <li>Policy and service updates.</li>
+        </ul>
+        <p>Marketing communications will be handled in accordance with applicable law and relevant consent or preference requirements.
+        Users are responsible for maintaining accurate contact details and checking important service notifications.</p>
+
+        <!-- SECTION 21 -->
+        <h2 id="section-21">21. DISCLAIMERS AND NO GUARANTEE OF RESULTS</h2>
+        <p>GYC provides marketing, technology, campaign coordination and related services.</p>
+        <p>To the extent permitted by law, GYC does not guarantee:</p>
+        <ul>
+            <li>A particular number of views, impressions, likes, comments or followers.</li>
+            <li>A specific amount of sales, revenue, leads or conversions.</li>
+            <li>Viral content or social media growth.</li>
+            <li>Brand approval or creator selection.</li>
+            <li>Continuous availability of third-party platforms.</li>
+            <li>Uninterrupted or error-free platform operation.</li>
+            <li>Particular business or financial outcomes from a campaign.</li>
+        </ul>
+        <p>Marketing results depend on several factors, including audience behaviour, content quality, market conditions, brand reputation, product suitability, platform algorithms and third-party systems.</p>
+        <p>GYC will provide services in accordance with the agreed scope and applicable legal obligations. Nothing in these Terms excludes warranties or protections that cannot legally be excluded.</p>
+
+
+
+
+
     </div>
   </main>
 
-  <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500">
-    &copy; 2026 GetYouCollab (GYC). All rights reserved.
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 GetYouCollab (GYC). All rights reserved.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="/privacy-policy" class="text-[#1749E8] font-semibold">Privacy Policy</a>
+        <a href="/security-policy" class="hover:text-[#1749E8] transition">Security Policy</a>
+        <a href="/terms-of-service" class="hover:text-[#1749E8] transition">Terms of Service</a>
+        <a href="/subscription-policy" class="hover:text-[#1749E8] transition">Subscription Policy</a>
+        <a href="/data-deletion-policy" class="hover:text-[#1749E8] transition">Data Deletion Policy</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

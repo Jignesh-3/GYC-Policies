@@ -51,28 +51,403 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
-  <header class="bg-white border-b border-slate-200">
+
+   <!-- Top Navigation -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-2 font-bold text-slate-900">
-        <span>GetYouCollab</span>
-        <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-[#1749E8]">Trust Center</span>
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo.png" alt="GYC Logo" class="h-8 w-8 rounded-lg object-contain" onerror="this.style.display='none'" />
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-slate-900 tracking-tight text-base">GetYouCollab</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-[#1749E8] border border-blue-100">
+            Trust Center
+          </span>
+        </div>
       </a>
-      <a href="index.html" class="text-xs font-semibold text-[#1749E8] hover:underline">&larr; All Policies</a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/privacy-policy" class="text-[#1749E8] font-semibold">Privacy</a>
+        <a href="/security-policy" class="hover:text-[#1749E8] transition">Security</a>
+        <a href="/terms-of-service" class="hover:text-[#1749E8] transition">Terms</a>
+        <a href="/subscription-policy" class="hover:text-[#1749E8] transition">Subscription</a>
+      </nav>
     </div>
   </header>
 
-  <main class="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-12">
-    <div class="bg-white rounded-2xl border border-slate-200 p-8">
-      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-[#1749E8]">Publishing Soon</span>
-      <h1 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">Subscription Policy</h1>
-      <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-        The full version of this document is currently undergoing final legal formatting. For immediate inquiries, please review our <a href="privacy-policy.html" class="text-[#1749E8] font-medium hover:underline">Privacy Policy</a> or contact <a href="mailto:support@getyoucollab.com" class="text-[#1749E8] font-medium hover:underline">support@getyoucollab.com</a>.
+  <!-- Page Header -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <a href="index.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1749E8] hover:underline mb-4">
+        <span>&larr;</span>
+        <span>Back to Trust Center</span>
+      </a>
+      <div class="flex flex-wrap items-center gap-3 mb-3">
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
+          Effective Date: December 2026
+        </span>
+        <span class="text-xs text-slate-500">
+          Last Updated: December 7, 2026
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+        Privacy Policy
+      </h1>
+      <p class="mt-3 text-base text-slate-600 max-w-2xl leading-relaxed">
+        This Privacy Policy explains how GetYouCollab (&ldquo;GYC&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, shares, and protects information across our CRM platform, affiliate tracking links, and connected messaging integrations.
       </p>
+    </div>
+  </section>
+
+  <!-- Main Content + Sticky Sidebar -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Sticky Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-4 sticky top-24 bg-white rounded-2xl border border-slate-200 p-5">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">On This Page</p>
+        <ul class="space-y-2.5 text-sm font-medium text-slate-600">
+          <li><a href="#section-1" class="hover:text-[#1749E8] transition block">1. Introduction</a></li>
+          <li><a href="#section-2" class="hover:text-[#1749E8] transition block">2. Services Covered Under This Policy</a></li>
+          <li><a href="#section-3" class="hover:text-[#1749E8] transition block">3. Free Services</a></li>
+          <li><a href="#section-4" class="hover:text-[#1749E8] transition block">4. Subscription Plans &amp; Billing</a></li>
+          <li><a href="#section-5" class="hover:text-[#1749E8] transition block">5. Payment Terms</a></li>
+          <li><a href="#section-6" class="hover:text-[#1749E8] transition block">6. Automatic Renewal &amp; Recurring Payments</a></li>
+          <li><a href="#section-7" class="hover:text-[#1749E8] transition block">7. Subscription Cancellation Policy</a></li>
+          <li><a href="#section-8" class="hover:text-[#1749E8] transition block">8. Refund Policy</a></li>
+          <li><a href="#section-9" class="hover:text-[#1749E8] transition block">9. Non-Refundable Circumstances</a></li>
+          <li><a href="#section-10" class="hover:text-[#1749E8] transition block">10. How to Request a Refund</a></li>
+          <li><a href="#section-11" class="hover:text-[#1749E8] transition block">11. Refund Review &amp; Processing</a></li>
+          <li><a href="#section-12" class="hover:text-[#1749E8] transition block">12. Failed &amp; Duplicate Payments</a></li>
+          <li><a href="#section-13" class="hover:text-[#1749E8] transition block">13. Subscription Downgrade &amp; Upgrade</a></li>
+          <li><a href="#section-14" class="hover:text-[#1749E8] transition block">14. Suspension Due to Non-Payment</a></li>
+          <li><a href="#section-15" class="hover:text-[#1749E8] transition block">15. Chargebacks &amp; Payment Disputes</a></li>
+          <li><a href="#section-16" class="hover:text-[#1749E8] transition block">16. Changes to Subscription &amp; Refund Terms</a></li>
+          <li><a href="#section-17" class="hover:text-[#1749E8] transition block">17. Contact &amp; Grievance Redressal</a></li>
+          <li><a href="#section-18" class="hover:text-[#1749E8] transition block">18. Governing Law</a></li>
+        </ul>
+      </aside>
+
+      <!-- Policy Document Body  -->
+      <article class="lg:col-span-8 bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 policy-prose">
+
+        <!-- SECTION 1 -->
+        <h2 id="section-1">1. Introduction</h2>
+        <p>This Subscription, Cancellation and Refund Policy governs the purchase, renewal, cancellation and refund of paid services offered by GetYouCollab (GYC).
+        GYC primarily operates as an influencer and brand marketing agency, offering technology-enabled services to brands, including Customer Relationship Management (CRM), Performance Reporting System (PRS), influencer campaign management and related marketing services.
+        This policy explains the applicable payment conditions, subscription terms, cancellation procedures and refund eligibility.
+        By purchasing or subscribing to any paid GYC service, you agree to the terms described in this policy and the applicable service agreement or order confirmation.</p>
+
+        <!-- SECTION 2 -->
+        <h2 id="section-2">2. Services Covered Under This Policy</h2>
+        <p>This policy applies to the following paid services offered by GYC:</p>
+        <p><strong>2.1 CRM Subscription</strong></p>
+        <p>GYC provides brands with CRM subscription services to manage relevant business and campaign operations, which may include:</p>
+        <ul>
+            <li>Brand and creator management.</li>
+            <li>Campaign and promotional activity management.</li>
+            <li>Sales and order information management.</li>
+            <li>Shipped and unshipped order tracking.</li>
+            <li>Promotional product and sample management.</li>
+            <li>Revenue distribution information.</li>
+            <li>Other features included in the subscribed plan.</li>
+        </ul>
+        <p><strong>2.2 PRS Subscription</strong></p>
+        <p>GYC provides PRS subscription services to brands, which may include:</p>
+        <ul>
+            <li>Influencer and creator performance analytics.</li>
+            <li>Campaign-wise performance reporting.</li>
+            <li>Combined campaign reporting.</li>
+            <li>Campaign sales and performance information.</li>
+            <li>Commission and revenue-related reporting.</li>
+            <li>Selected influencer performance overviews.</li>
+            <li>Creator-specific campaign and affiliate performance information.</li>
+        </ul>
+        <p>The exact features available will depend on the subscription plan purchased.</p>
+
+        <p><strong>2.3 Combined CRM + PRS Subscription</strong></p>
+        <p>Where offered, brands may purchase a combined CRM and PRS subscription.
+        The applicable subscription fee, features, billing cycle and other conditions will be communicated before purchase.</p>
+        
+        <p><strong>2.4 Influencer and Brand Marketing Campaign Services</strong></p>
+        <p>GYC may charge brands separate fees for influencer marketing and campaign management services.</p>
+        <p>These may include:</p>
+        <ul>
+            <li>Fixed campaign management fees.</li>
+            <li>Creator coordination and management fees.</li>
+            <li>Campaign execution charges.</li>
+            <li>Optional performance-based commissions.</li>
+            <li>Other agreed marketing service charges.</li>
+        </ul>
+        <p>Campaign fees are governed by the relevant campaign agreement and are not automatically included in CRM or PRS subscriptions.</p>
+
+        <p><strong>2.5 E-commerce Website Development Services</strong></p>
+        <p>GYC may provide e-commerce website development, hosting coordination, maintenance and related technical services to brands.
+        These services are separately priced and governed by their respective project proposal, service agreement or maintenance agreement.
+        They are not included in CRM or PRS subscriptions unless expressly stated.</p>
+
+        <!-- SECTION 3 -->
+        <h2 id="section-3">3. Free Services</h2>
+        <p>The following services are provided without a paid subscription fee:</p>
+        <p><strong>Creator Portal:</strong>Free access for registered creators to access their authorised creator-related features.</p>
+        <p><strong>GYC Admin Portal:</strong>Free internal administrative access for authorised GYC personnel.</p>
+        <p>The free availability of these services does not create any entitlement to paid brand subscription features.
+        GYC may introduce additional free or paid features in the future, subject to appropriate notice and applicable terms.</p>
+
+        <!-- SECTION 4 -->
+        <h2 id="section-4">4. Subscription Plans and Billing</h2>
+        <p>GYC may offer the following subscription billing options:</p>
+
+        <p><strong>4.1 Monthly Subscription</strong></p>
+        <ul>
+            <li>Subscription fees are payable monthly.</li>
+            <li>The subscription period begins on the activation date or the date specified in the order confirmation.</li>
+            <li>Monthly subscriptions continue according to the selected billing arrangement until cancelled.</li>
+            <li>Renewal charges will be disclosed before purchase and processed only through an appropriately authorised payment arrangement.</li>
+        </ul>
+
+        <p><strong>4.2 Annual Subscription</strong></p>
+        <ul>
+            <li>Subscription fees are payable annually.</li>
+            <li>The subscription remains active for the agreed annual subscription period.</li>
+            <li>Any discounted annual pricing will be communicated before purchase.</li>
+            <li>Annual subscription renewal conditions will be disclosed at the time of purchase.</li>
+        </ul>
+
+        <p><strong>4.3 Subscription Pricing</strong></p>
+        <p>All applicable subscription prices, taxes, billing periods and additional charges will be displayed or communicated before payment.
+        Prices may vary depending on the selected plan, features, service requirements and applicable commercial arrangements.</p>
+        <p>GYC reserves the right to revise subscription prices for future billing periods by providing appropriate prior notice.
+        Any revised price will not be applied retrospectively to a prepaid subscription period.</p>
+
+
+        <!-- SECTION 5 -->
+        <h2 id="section-5">5. Payment Terms</h2>
+        <ul>
+            <li>Payments must be made through payment methods authorised or provided by GYC.</li>
+            <li>Subscription activation may depend on successful payment confirmation.</li>
+            <li>Applicable taxes, including GST where applicable, will be charged separately or included in the displayed price as specified.</li>
+            <li>Customers are responsible for providing accurate billing information.</li>
+            <li>Payment confirmation or an invoice may be provided after successful payment.</li>
+            <li>GYC does not request customers to share payment passwords, OTPs or confidential banking credentials.</li>
+        </ul>
+        <p>A payment initiated but not successfully received by GYC will not automatically be treated as a completed subscription purchase.</p>
+
+
+        <!-- SECTION 6 -->
+        <h2 id="section-6">6. Automatic Renewal and Recurring Payments</h2>
+        <p>Where automatic renewal is offered, customers will be informed of the applicable renewal frequency, amount and payment arrangement before authorising it.</p>
+        <ul>
+            <li>Automatic renewal will require appropriate customer authorisation.</li>
+            <li>Customers will be informed of applicable recurring payment conditions.</li>
+            <li>Customers may cancel or withdraw an authorised recurring payment arrangement through the available GYC or payment-provider process.</li>
+            <li>Cancellation of a recurring payment mandate does not automatically cancel an outstanding contractual payment obligation.</li>
+            <li>GYC will not intentionally initiate recurring charges without the required authorisation.</li>
+        </ul>
+        <p>Recurring payments will be processed subject to applicable Reserve Bank of India requirements and the relevant payment provider's procedures.</p>
+
+
+        <!-- SECTION 7 -->
+        <h2 id="section-7">7. Subscription Cancellation Policy</h2>
+        <p>Customers may request cancellation of their CRM, PRS or combined subscription by contacting GYC through the official contact details.</p>
+        <p><strong>7.1 Monthly Subscriptions</strong></p>
+        <ul>
+            <li>Customers may request cancellation before the next billing date.</li>
+            <li>Cancellation will generally take effect at the end of the already-paid subscription period, unless otherwise agreed.</li>
+            <li>Access to paid subscription features may continue until the end of the paid period.</li>
+            <li>No further renewal should be initiated after an effective cancellation, subject to the payment arrangement and applicable processing requirements.</li>
+        </ul>
+
+        <p><strong>7.2 Annual Subscriptions</strong></p>
+        <ul>
+            <li>Customers may request cancellation of future renewal at any time.</li>
+            <li>Unless otherwise agreed or required by law, cancellation of an annual subscription does not automatically entitle the customer to a refund for the unused portion of the prepaid subscription period.</li>
+            <li>Access may continue until the end of the prepaid annual period.</li>
+            <li>Any exceptional refund request will be reviewed under Section 8.</li>
+        </ul>
+
+        <p><strong>7.3 Cancellation by GYC</strong></p>
+        <p>GYC may suspend or terminate a subscription where reasonably necessary due to:</p>
+        <ul>
+            <li>Serious violation of applicable service terms.</li>
+            <li>Fraudulent or unauthorised activity.</li>
+            <li>Non-payment of applicable charges.</li>
+            <li>Security risks or misuse of GYC systems.</li>
+            <li>Legal or regulatory requirements.</li>
+            <li>Discontinuation of a service, subject to applicable contractual and legal obligations.</li>
+        </ul>
+        <p>Where reasonably practicable, GYC will provide prior notice and an opportunity to resolve the issue.</p>
+        <p>Where GYC discontinues a prepaid service without providing the contracted service, an appropriate refund or alternative remedy will be considered in accordance with the agreement and applicable law.</p>
+
+        <!-- SECTION 8 -->
+        <h2 id="section-8">8. Refund Policy</h2>
+        <p>GYC aims to maintain a transparent and fair refund process.
+        Refund eligibility depends on the type of service purchased, the circumstances of the request and the applicable contractual terms.</p>
+        
+        <p><strong>8.1 CRM and PRS Subscription Refunds</strong></p>
+        <p>Subscription payments are generally non-refundable once the relevant subscription period has commenced and access to the contracted service has been provided.</p>
+        <p>However, refund requests may be considered in circumstances including:</p>
+        <ul>
+            <li>Duplicate subscription payments.</li>
+            <li>Incorrect or unauthorised charges established after investigation.</li>
+            <li>Payment received but subscription access not activated due to an issue attributable to GYC.</li>
+            <li>Material failure to provide the contracted subscription service that remains unresolved.</li>
+            <li>Service discontinuation by GYC during a prepaid subscription period.</li>
+            <li>Other circumstances where a refund is required under applicable law or an agreed contract.</li>
+        </ul>
+        <p>Where a refund is approved, the amount will be determined based on the circumstances and applicable contractual obligations.</p>
+
+        <p><strong>8.2 Annual Subscription Refunds</strong></p>
+        <p>Annual subscriptions are generally prepaid for the agreed subscription period.
+        A refund for an unused period is not automatic merely because a customer chooses to discontinue using the service.
+        However, GYC may review exceptional circumstances, including material service failure, duplicate payments or discontinuation of the contracted service by GYC.
+        Any applicable statutory rights remain unaffected.</p>
+
+        <p><strong>8.3 Campaign Management Fees</strong></p>
+        <p>Campaign management fees and other marketing service charges are separate from CRM and PRS subscription fees.</p>
+        <p>Refund eligibility will depend on:</p>
+        <ul>
+            <li>Whether campaign planning or execution has commenced.</li>
+            <li>Whether creator coordination or onboarding has taken place.</li>
+            <li>Whether deliverables or services have been completed.</li>
+            <li>Whether campaign costs or third-party commitments have already been incurred.</li>
+            <li>The cancellation and refund terms agreed in the campaign contract.</li>
+        </ul>
+        <p>Any refund or adjustment will be determined under the relevant campaign agreement and applicable law.</p>
+
+        <p><strong>8.4 Creator Payments and Commissions</strong></p>
+        <p>Creator payments, agreed commissions and campaign-related revenue distributions are governed by the relevant campaign terms and agreements.
+        GYC will review payment disputes, incorrect calculations and eligible adjustments based on campaign records and agreed commercial terms.
+        Subscription refunds do not automatically cancel any separately accrued creator payment or commission obligations.</p>
+
+        <p><strong>8.5 E-commerce Website Development Fees</strong></p>
+        <p>Website development and maintenance payments are governed by the applicable project or service agreement.</p>
+        <p>Refund eligibility may depend on:</p>
+        <ul>
+            <li>Project commencement.</li>
+            <li>Work completed.</li>
+            <li>Development milestones achieved.</li>
+            <li>Resources and third-party costs incurred.</li>
+            <li>Agreed project cancellation terms.</li>
+            <li>Any material failure to provide the contracted service.</li>
+        </ul>
+        <p>Any refundable amount will be assessed against the work completed, the agreed payment milestones and applicable legal obligations.</p>
+
+        <!-- SECTION 9 -->
+        <h2 id="section-9">9. Non-Refundable Circumstances</h2>
+        <p>Subject to applicable law and the specific agreement, refunds will generally not be available merely because:</p>
+        <ul>
+            <li>A customer changes their mind after the service has commenced.</li>
+            <li>A customer does not use the subscription features.</li>
+            <li>A customer does not achieve expected business, sales or marketing results.</li>
+            <li>A campaign generates fewer sales, views, impressions or engagements than anticipated.</li>
+            <li>A customer fails to provide required information, materials or approvals.</li>
+            <li>A customer violates the applicable service terms.</li>
+            <li>A customer independently decides to discontinue a service that has already been provided.</li>
+        </ul>
+        <p>Nothing in this section limits any refund or other remedy required by applicable law.</p>
+
+        <!-- SECTION 10 -->
+        <h2 id="section-10">10. How to Request a Refund</h2>
+        <p>Customers wishing to request a refund must contact:</p>
+        <p><strong>Email:</strong>getyoucollab@gmail.com</p>
+        <p><strong>Subject:</strong>Refund Request – GYC</p>
+        <p>Please provide:</p>
+        <ul>
+            <li>Full name or registered business name.</li>
+            <li>Registered email address.</li>
+            <li>Subscription or service purchased.</li>
+            <li>Transaction ID or payment reference.</li>
+            <li>Payment date and amount.</li>
+            <li>Reason for the refund request.</li>
+            <li>Relevant supporting documents, if applicable.</li>
+        </ul>
+        <p>GYC may request additional information reasonably necessary to verify the transaction and evaluate the request.</p>
+
+
+        <!-- SECTION 11 -->
+        <h2 id="section-11">11. Refund Review and Processing</h2>
+        <p>Upon receiving a refund request:</p>
+        <ul>
+            <li>GYC will acknowledge and register the request.</li>
+            <li>The payment and subscription records will be reviewed.</li>
+            <li>The reason for the request and applicable agreement will be assessed.</li>
+            <li>GYC will communicate its decision or request further information.</li>
+            <li>Approved refunds will be initiated through the original payment method or another mutually agreed permitted method.</li>
+        </ul>
+        <p>Refunds will be processed within a reasonable period and within applicable legal or payment-system timelines.
+        The time taken for the refunded amount to appear in the customer's account may depend on the bank, card issuer, UPI provider or payment gateway.</p>
+
+        <!-- SECTION 12 -->
+        <h2 id="section-12">12. Failed and Duplicate Payments</h2>
+        <p><strong>12.1 Failed Payments</strong></p>
+        <p>If a payment is deducted from the customer's account but GYC does not receive confirmation or the subscription is not activated, the customer should contact GYC with the transaction reference.
+        GYC will verify the payment status and coordinate an appropriate resolution.</p>
+        
+        <p><strong>12.2 Duplicate Payments</strong></p>
+        <p>If a customer is charged more than once for the same subscription or service, GYC will investigate the transactions.
+        Verified duplicate payments will be refunded or otherwise resolved appropriately.</p>
+
+        <!-- SECTION 13 -->
+        <h2 id="section-13">13. Subscription Downgrade and Upgrade</h2>
+        <p>Where supported, customers may request to upgrade or downgrade their subscription plans.</p>
+        <ul>
+            <li>Upgrades may require payment of an additional amount.</li>
+            <li>Downgrades may take effect at the next billing cycle unless otherwise agreed.</li>
+            <li>Changes in available features will depend on the selected plan.</li>
+            <li>Any adjustment, credit or additional charge will be communicated before confirmation.</li>
+        </ul>
+        <p>A plan change does not automatically create a right to a refund for the previous subscription payment.</p>
+
+        <!-- SECTION 14 -->
+        <h2 id="section-14">14. Suspension Due to Non-Payment</h2>
+        <p>If a subscription payment is unsuccessful or remains outstanding, GYC may notify the customer and provide an opportunity to complete the payment.
+        Where payment remains outstanding, GYC may temporarily restrict access to paid features.
+        Access may be restored after successful payment and verification.
+        Any suspension or termination will be handled subject to the applicable agreement and law.</p>
+
+        <!-- SECTION 15 -->
+        <h2 id="section-15">15. Chargebacks and Payment Disputes</h2>
+        <p>Customers are encouraged to contact GYC first to resolve payment-related concerns.
+        GYC will review disputed transactions using relevant payment records, subscription information and service records.
+        Nothing in this policy prevents customers from exercising their rights through their bank, payment provider or applicable legal mechanisms.</p>
+
+        <!-- SECTION 16 -->
+        <h2 id="section-16">16. Changes to Subscription and Refund Terms</h2>
+        <p>GYC may update this policy to reflect changes in its services, subscription structures, payment arrangements, technology or applicable legal requirements.
+        Updated terms will be published on the official website with a revised Last Updated date.
+        Material changes affecting existing subscriptions will be communicated appropriately and will not retrospectively remove rights already accrued under applicable law or contract.</p>
+
+
+        <!-- SECTION 17 -->
+        <h2 id="section-17">17. Contact and Grievance Redressal</h2>
+        <p>For subscription, cancellation, payment or refund-related enquiries, please contact:
+        <strong>GetYouCollab (GYC)</strong></p>
+        <p><strong>Legal structure:</strong>Partnership firm operating under a partnership deed</p>
+        <p><strong>Legal / Firm Name:</strong>GETYOUCOLLAB (GYC)</p>
+        <p><strong>Security / Privacy Email:</strong>getyoucollab@gmail.com</p>
+        <p><strong>Principal Business Address:</strong>Room no.11, Sadguru Sai Soc. Singh Estate, Thakur Village, Kandivali(E), Mumbai-400101</p>
+        <p><strong>Authorised Security Contact:</strong>Roshan Yadav</p>
+        <p>GYC will acknowledge and address complaints within the timelines prescribed by applicable law.</p>
+
+        <!-- SECTION 18 -->
+        <h2 id="section-18">18. Governing Law</h2>
+        <p>This policy is intended to be governed by the laws of India, subject to applicable mandatory legal requirements.
+        Any dispute relating to subscriptions, cancellations or refunds will be addressed in accordance with applicable law and the relevant service agreements between the parties.</p>
+
     </div>
   </main>
 
-  <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500">
-    &copy; 2026 GetYouCollab (GYC). All rights reserved.
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 GetYouCollab (GYC). All rights reserved.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="/privacy-policy" class="text-[#1749E8] font-semibold">Privacy Policy</a>
+        <a href="/security-policy" class="hover:text-[#1749E8] transition">Security Policy</a>
+        <a href="/terms-of-service" class="hover:text-[#1749E8] transition">Terms of Service</a>
+        <a href="/subscription-policy" class="hover:text-[#1749E8] transition">Subscription Policy</a>
+        <a href="/data-deletion-policy" class="hover:text-[#1749E8] transition">Data Deletion Policy</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

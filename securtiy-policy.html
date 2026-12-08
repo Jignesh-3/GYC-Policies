@@ -51,28 +51,451 @@
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
-  <header class="bg-white border-b border-slate-200">
+  <!-- Top Navigation -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-2 font-bold text-slate-900">
-        <span>GetYouCollab</span>
-        <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-[#1749E8]">Trust Center</span>
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="logo.png" alt="GYC Logo" class="h-8 w-8 rounded-lg object-contain" onerror="this.style.display='none'" />
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-slate-900 tracking-tight text-base">GetYouCollab</span>
+          <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-[#1749E8] border border-blue-100">
+            Trust Center
+          </span>
+        </div>
       </a>
-      <a href="index.html" class="text-xs font-semibold text-[#1749E8] hover:underline">&larr; All Policies</a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/privacy-policy" class="text-[#1749E8] font-semibold">Privacy</a>
+        <a href="/security-policy" class="hover:text-[#1749E8] transition">Security</a>
+        <a href="/terms-of-service" class="hover:text-[#1749E8] transition">Terms</a>
+        <a href="/subscription-policy" class="hover:text-[#1749E8] transition">Subscription</a>
+      </nav>
     </div>
   </header>
 
-  <main class="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-12">
-    <div class="bg-white rounded-2xl border border-slate-200 p-8">
-      <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-[#1749E8]">Publishing Soon</span>
-      <h1 class="mt-3 text-2xl sm:text-3xl font-bold text-slate-900">Security Policy</h1>
-      <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-        The full version of this document is currently undergoing final legal formatting. For immediate inquiries, please review our <a href="privacy-policy.html" class="text-[#1749E8] font-medium hover:underline">Privacy Policy</a> or contact <a href="mailto:support@getyoucollab.com" class="text-[#1749E8] font-medium hover:underline">support@getyoucollab.com</a>.
+  <!-- Page Header -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <a href="index.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1749E8] hover:underline mb-4">
+        <span>&larr;</span>
+        <span>Back to Trust Center</span>
+      </a>
+      <div class="flex flex-wrap items-center gap-3 mb-3">
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
+          Effective Date: December 2026
+        </span>
+        <span class="text-xs text-slate-500">
+          Last Updated: December 7, 2026
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+        Privacy Policy
+      </h1>
+      <p class="mt-3 text-base text-slate-600 max-w-2xl leading-relaxed">
+        This Privacy Policy explains how GetYouCollab (&ldquo;GYC&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, shares, and protects information across our CRM platform, affiliate tracking links, and connected messaging integrations.
       </p>
+    </div>
+  </section>
+
+  <!-- Main Content + Sticky Sidebar -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Sticky Table of Contents (Desktop) -->
+      <aside class="hidden lg:block lg:col-span-4 sticky top-24 bg-white rounded-2xl border border-slate-200 p-5">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">On This Page</p>
+        <ul class="space-y-2.5 text-sm font-medium text-slate-600">
+          <li><a href="#section-1" class="hover:text-[#1749E8] transition block">1. Introduction</a></li>
+          <li><a href="#section-2" class="hover:text-[#1749E8] transition block">2. Scope of This Policy</a></li>
+          <li><a href="#section-3" class="hover:text-[#1749E8] transition block">3. Information Security Principles</a></li>
+          <li><a href="#section-4" class="hover:text-[#1749E8] transition block">4. Access Control &amp; User Authentication</a></li>
+          <li><a href="#section-5" class="hover:text-[#1749E8] transition block">5. Data Protection &amp; Confidentiality</a></li>
+          <li><a href="#section-6" class="hover:text-[#1749E8] transition block">6. Server &amp; Infrastructure Security</a></li>
+          <li><a href="#section-7" class="hover:text-[#1749E8] transition block">7. Database &amp; Storage Security</a></li>
+          <li><a href="#section-8" class="hover:text-[#1749E8] transition block">8. API &amp; Third-Party Integration Security</a></li>
+          <li><a href="#section-9" class="hover:text-[#1749E8] transition block">9. Secure Software Development &amp; Maintenance</a></li>
+          <li><a href="#section-10" class="hover:text-[#1749E8] transition block">10. Employee, Partner &amp; Contractor Responsibilities</a></li>
+          <li><a href="#section-11" class="hover:text-[#1749E8] transition block">11. Third-Party Service Provider Security</a></li>
+          <li><a href="#section-12" class="hover:text-[#1749E8] transition block">12. Backup &amp; Disaster Recovery</a></li>
+          <li><a href="#section-13" class="hover:text-[#1749E8] transition block">13. Security Monitoring &amp; Logging</a></li>
+          <li><a href="#section-14" class="hover:text-[#1749E8] transition block">14. Security Incident &amp; Data Breach Management</a></li>
+          <li><a href="#section-15" class="hover:text-[#1749E8] transition block">15. Data Retention &amp; Secure Disposal</a></li>
+          <li><a href="#section-16" class="hover:text-[#1749E8] transition block">16. Business Continuity</a></li>
+          <li><a href="#section-17" class="hover:text-[#1749E8] transition block">17. User Responsibilities</a></li>
+          <li><a href="#section-18" class="hover:text-[#1749E8] transition block">18. Security Policy Review &amp; Updates</a></li>
+          <li><a href="#section-19" class="hover:text-[#1749E8] transition block">19. Legal &amp; Regulatory Compliance</a></li>
+          <li><a href="#section-20" class="hover:text-[#1749E8] transition block">20. Contact Information</a></li>
+        </ul>
+      </aside>
+        
+      <!-- Policy Document Body  -->
+      <article class="lg:col-span-8 bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 policy-prose">
+
+        <!-- SECTION 1 -->
+        <h2 id="section-1">1. Introduction</h2>
+        <p>GetYouCollab (GYC) is committed to maintaining the confidentiality, integrity and availability of information processed through its websites, portals, applications, business operations and technology infrastructure.</p>
+        <p>This Information Security Policy establishes the principles, responsibilities and security practices intended to protect GYC's systems, business information, brand data, creator information and other confidential information against unauthorised access, misuse, alteration, disclosure, loss or destruction.</p>
+        <p>GYC recognises that information security is essential to maintaining the trust of brands, creators, clients, business partners and website visitors.</p>
+        <p>This policy applies to GYC's authorised personnel, technology systems, service providers and other parties who access or process information on behalf of GYC, to the extent applicable.</p>
+
+        <!-- SECTION 2 -->
+        <h2 id="section-2">2. Scope of This Policy</h2>
+        <p><strong>This policy covers information and systems associated with:</strong></p>
+        <ul>
+            <li>GYC's official website and online services.</li>
+            <li>Brand portals and creator portals.</li>
+            <li>Customer Relationship Management (CRM) systems.</li>
+            <li>Performance Reporting System (PRS).</li>
+            <li>Campaign management and influencer marketing operations.</li>
+            <li>Brand and creator account information.</li>
+            <li>E-commerce websites developed or maintained for brands.</li>
+            <li>WhatsApp Business Platform and authorised Meta API integrations.</li>
+            <li>Databases, cloud servers, hosting environments and storage systems.</li>
+            <li>Business communications, documents and internal records.</li>
+            <li>Third-party software, integrations and service providers.</li>
+        </ul>
+
+        <!-- SECTION 3 -->
+        <h2 id="section-3">3. Information Security Principles</h2>
+        <p><strong>GYC follows three fundamental information security principles.</strong></p>
+        <p><strong>3.1 Confidentiality</strong></p>
+        <p>Information must be accessible only to authorised individuals and systems.</p>
+        <p>GYC aims to prevent unauthorised disclosure of:</p>
+        <ul>
+            <li>Personal information.</li>
+            <li>Brand and creator information.</li>
+            <li>Campaign details and commercial agreements.</li>
+            <li>Financial and commission-related records.</li>
+            <li>Account credentials and authentication information.</li>
+            <li>Internal business documents.</li>
+        </ul>
+
+        <p><strong>3.2 Integrity</strong></p>
+        <p>Information must remain accurate, complete and protected against unauthorised modification.</p>
+        <p>GYC aims to implement appropriate access restrictions, validation mechanisms, system logs and other safeguards to protect information integrity.</p>
+
+        <p><strong>3.3 Availability</strong></p>
+        <p>Authorised users should be able to access GYC services and information when reasonably required.
+        GYC aims to maintain appropriate backups, infrastructure safeguards, monitoring and recovery procedures to support service availability.</p>
+
+        <!-- SECTION 4 -->
+        <h2 id="section-4">4. Access Control and User Authentication</h2>
+        <p>GYC follows a restricted-access approach based on users' roles and responsibilities.</p>
+        <p><strong>4.1 Role-Based Access Control (RBAC)</strong></p>
+        <p>Access to GYC systems and information should be granted according to the user's authorised role.</p>
+        <p>The primary roles include:</p>
+        <p><strong>Administrator :</strong></p>
+        <ul>
+            <li>Access to authorised internal administration functions.</li>
+            <li>Management of brands, creators and campaigns.</li>
+            <li>Access to business-level reporting and operational information according to assigned permissions.</li>
+            <li>Management of authorised platform configurations.</li>
+        </ul>
+
+        <p><strong>Brand Users</strong></p>
+        <ul>
+            <li>Access to their own brand accounts and authorised campaign information.</li>
+            <li>Access to relevant creator performance and campaign reports.</li>
+            <li>Access to authorised CRM and PRS features.</li>
+            <li>No access to unrelated brands' confidential information.</li>
+        </ul>
+
+        <p><strong>Creator / Influencer Users</strong></p>
+        <ul>
+            <li>Access to their own creator profiles and campaign participation.</li>
+            <li>Access to their own performance and sales information.</li>
+            <li>Access to authorised campaign details and updates.</li>
+            <li>No access to confidential brand administration functions or other creators' private information.</li>
+        </ul>
+        <p>GYC aims to ensure that users cannot access information outside their assigned permissions.</p>
+
+        <p><strong>4.2 Authentication</strong></p>
+        <p>GYC aims to implement appropriate authentication safeguards, which may include:</p>
+        <ul>
+            <li>Secure login mechanisms.</li>
+            <li>Password protection and secure password storage.</li>
+            <li>Session management and automatic session expiration where appropriate.</li>
+            <li>Account verification mechanisms.</li>
+            <li>Multi-factor authentication for privileged accounts where supported.</li>
+            <li>Protection against repeated unauthorised login attempts.</li>
+        </ul>
+        <p>Users must not share their account credentials with unauthorised individuals.</p>
+
+        <p><strong>4.3 Administrative Access</strong></p>
+        <p>Administrative and privileged access must be restricted to authorised personnel.
+        Access should be reviewed periodically and removed when an individual no longer requires it.</p>
+
+        <!-- SECTION 5 -->
+        <h2 id="section-5">5. Data Protection and Confidentiality</h2>
+        <p>GYC takes reasonable measures to protect personal, business and operational information.</p>
+        <p>Depending on the system and data involved, safeguards may include:</p>
+        <ul>
+            <li>Encryption during data transmission.</li>
+            <li>Appropriate encryption or protection of stored information.</li>
+            <li>Secure password and credential management.</li>
+            <li>Restricted database access.</li>
+            <li>Separation of user roles and permissions.</li>
+            <li>Secure handling of confidential files.</li>
+            <li>Access logging and monitoring.</li>
+            <li>Controlled information sharing.</li>
+        </ul>
+        <p>GYC does not intend to expose confidential brand or creator information to unauthorised users.
+        Information must not be copied, downloaded, transferred or disclosed for unauthorised purposes.</p>
+
+        <!-- SECTION 6 -->
+        <h2 id="section-6">6. Server and Infrastructure Security</h2>
+        <p>GYC aims to maintain secure hosting and infrastructure environments for its websites, applications and backend services.</p>
+        <p>Security practices may include:</p>
+        <ul>
+            <li>Restricting server access to authorised administrators.</li>
+            <li>Using secure remote access mechanisms.</li>
+            <li>Keeping operating systems and server software updated.</li>
+            <li>Configuring firewalls and restricting unnecessary network ports.</li>
+            <li>Using SSL/TLS certificates for secure website communication.</li>
+            <li>Protecting databases from direct public access.</li>
+            <li>Securing application programming interfaces (APIs).</li>
+            <li>Monitoring infrastructure availability and suspicious activity.</li>
+            <li>Maintaining appropriate server and application logs.</li>
+            <li>Applying security patches and configuration updates.</li>
+        </ul>
+        <p>Production systems should be separated from development and testing environments where reasonably practicable.
+Administrative interfaces and internal services should not be unnecessarily exposed to the public internet.</p>
+
+        <!-- SECTION 7 -->
+        <h2 id="section-7">7. Database and Storage Security</h2>
+        <p>GYC may process personal information, campaign records, account information, sales records and other business information through its databases and storage systems.</p>
+        <p><strong>GYC aims to implement:</strong></p>
+        <ul>
+            <li>Restricted database access.</li>
+            <li>Secure Database authentication</li>
+            <li>Appropriate permissions for database users.</li>
+            <li>Secure database connections.</li>
+            <li>Regular backup procedures.</li>
+            <li>Protection against unauthorised database queries and modifications.</li>
+            <li>Controlled access to stored files and documents.</li>
+            <li>Secure handling of database exports and backups.</li>
+        </ul>
+        <p>Database credentials must not be exposed in publicly accessible source code, repositories or client-side applications.</p>
+
+        <!-- SECTION 8 -->
+        <h2 id="section-8">8. API and Third-Party Integration Security</h2>
+        <p><strong>GYC may integrate with third-party platforms and services, including:</strong></p>
+        <ul>
+            <li>WhatsApp Business Platform / WhatsApp API.</li>
+            <li>Instagram Graph API.</li>
+            <li>Facebook Graph API.</li>
+            <li>Payment Gateways</li>
+            <li>Email and communication providers.</li>
+            <li>Hosting and cloud infrastructure providers.</li>
+            <li>Other authorised business and technology services.</li>
+        </ul>
+        <p><strong>GYC aims to protect API integrations through:</strong></p>
+        <ul>
+            <li>Authorised application access.</li>
+            <li>Restricted API permissions.</li>
+            <li>Secure storage of access tokens and application secrets.</li>
+            <li>Appropriate authentication and authorisation mechanisms.</li>
+            <li>Secure API communication.</li>
+            <li>Monitoring and review of integration activity.</li>
+            <li>Revocation of access when no longer required.</li>
+            <li>Compliance with applicable third-party platform requirements.</li>
+        </ul>
+        <p>GYC will not knowingly request unnecessary permissions or use integrations for purposes unrelated to the authorised service.
+        Users should never share their social media account passwords with GYC.</p>
+
+        <!-- SECTION 9 -->
+        <h2 id="section-9">9. Secure Software Development and Maintenance</h2>
+        <p>GYC aims to follow appropriate security practices when developing, updating and maintaining its websites, portals and applications.</p>
+        <p><strong>These practices may include:</strong></p>
+        <ul>
+            <li>Input validation and sanitisation.</li>
+            <li>Protection against common application vulnerabilities.</li>
+            <li>Secure authentication and authorisation.</li>
+            <li>Protection against SQL injection and cross-site scripting.</li>
+            <li>Secure session handling.</li>
+            <li>API access restrictions.</li>
+            <li>Error handling without exposing confidential system information.</li>
+            <li>Dependency and software updates.</li>
+            <li>Testing before production deployment.</li>
+            <li>Reviewing security-related changes.</li>
+        </ul>
+        <p>Security vulnerabilities identified during development or operation should be assessed and addressed according to their severity.</p>
+
+        <!-- SECTION 10 -->
+        <h2 id="section-10">10. Employee, Partner and Contractor Responsibilities</h2>
+        <p><strong>Individuals authorised to access GYC information must:</strong></p>
+        <ul>
+            <li>Maintain confidentiality of business and user information.</li>
+            <li>Use systems only for authorised business purposes.</li>
+            <li>Protect account credentials and authentication devices.</li>
+            <li>Avoid sharing confidential information through unauthorised channels.</li>
+            <li>Report suspected security incidents promptly.</li>
+            <li>Follow applicable security procedures.</li>
+            <li>Avoid installing unauthorised or potentially harmful software on business systems.</li>
+            <li>Return or securely delete business information when access or engagement ends, subject to applicable retention requirements.</li>
+        </ul>
+        <p>GYC may restrict or revoke access where security requirements are violated.</p>
+
+        <!-- SECTION 11 -->
+        <h2 id="section-11">11. Third-Party Service Provider Security</h2>
+        <p>GYC may engage third-party service providers for hosting, infrastructure, communication, payment processing, analytics, software and other business functions.</p>
+        <p><strong>Where appropriate, GYC aims to:</strong></p>
+        <ul>
+            <li>Select service providers based on relevant security and operational considerations.</li>
+            <li>Review applicable privacy and security documentation.</li>
+            <li>Restrict information shared with providers to what is necessary.</li>
+            <li>Use appropriate contractual confidentiality and data protection provisions.</li>
+            <li>Review third-party access when services are discontinued.</li>
+            <li>Address security concerns involving third-party providers.</li>
+        </ul>
+        <p>Third-party services may have their own security practices, policies and contractual conditions.</p>
+
+        <!-- SECTION 12 -->
+        <h2 id="section-12">12. Backup and Disaster Recovery</h2>
+        <p>GYC recognises the importance of protecting business information against accidental deletion, system failures, cyber incidents and infrastructure disruptions.</p>
+        <p><strong>GYC aims to maintain appropriate backup and recovery procedures, which may include:</strong></p>
+        <ul>
+            <li>Regular backups of important databases.</li>
+            <li>Backups of essential application configurations and business records.</li>
+            <li>Restricted access to backup files.</li>
+            <li>Secure backup storage.</li>
+            <li>Periodic backup verification.</li>
+            <li>Recovery procedures for critical systems.</li>
+            <li>Restoration testing where appropriate.</li>
+        </ul>
+        <p>Backup frequency and retention periods may vary depending on system importance and operational requirements.</p>
+
+        <!-- SECTION 13 -->
+        <h2 id="section-13">13. Security Monitoring and Logging</h2>
+        <p>GYC aims to maintain appropriate records of important system and administrative activities.</p>
+        <p><strong>Depending on the systems involved, monitoring may include:</strong></p>
+        <ul>
+            <li>Login and authentication activity.</li>
+            <li>Administrative actions.</li>
+            <li>Account access events.</li>
+            <li>API activity.</li>
+            <li>Application errors.</li>
+            <li>Server and infrastructure events.</li>
+            <li>Unusual or suspicious access patterns.</li>
+        </ul>
+        <p>Logs should be protected against unauthorised access, alteration and deletion.
+        Monitoring information should be accessed only by authorised personnel and retained according to applicable operational and legal requirements.</p>
+
+        <!-- SECTION 14 -->
+        <h2 id="section-14">14. Security Incident and Data Breach Management</h2>
+        <p><strong>A security incident may include:</strong></p>
+        <ul>
+            <li>Unauthorised access to user accounts.</li>
+            <li>Exposure of confidential business information.</li>
+            <li>Database compromise.</li>
+            <li>Malware or ransomware incidents.</li>
+            <li>Unauthorised API access.</li>
+            <li>Loss or theft of devices containing business information.</li>
+            <li>Accidental disclosure of personal information.</li>
+            <li>Unauthorised alteration or deletion of important records.</li>
+        </ul>
+        <p><strong>14.1 Incident Response</strong></p>
+        <p>When a security incident is identified, GYC aims to:</p>
+        <ul>
+            <li>Identify and assess the incident.</li>
+            <li>Restrict or isolate affected systems where necessary.</li>
+            <li>Prevent further unauthorised access or disclosure.</li>
+            <li>Investigate the cause and potential impact.</li>
+            <li>Take corrective and recovery measures.</li>
+            <li>Preserve relevant incident records.</li>
+            <li>Notify affected individuals and relevant authorities where required by applicable law.</li>
+            <li>Review the incident and implement measures to reduce the likelihood of recurrence.</li>
+        </ul>
+        <p>14.2 Reporting a Security Incident</p>
+        <p>Users, brands, creators and other relevant parties may report suspected security issues through:</p>
+        <p><strong>Email:</strong>getyoucollab@gmail.com</p>
+        <p><strong>Subject:</strong>Security Incident Report</p>
+        <p>Reports should include a description of the issue and relevant details. Do not include passwords, authentication codes or confidential credentials.</p>
+
+        <!-- SECTION 15 -->
+        <h2 id="section-15">15. Data Retention and Secure Disposal</h2>
+        <p>GYC retains business and personal information only for as long as reasonably necessary for the relevant business, contractual, operational and legal purposes.
+        When information is no longer required, GYC aims to securely delete, anonymise or dispose of it, subject to applicable legal retention requirements.
+        Physical documents and digital records should be disposed of using appropriate methods to prevent unauthorised recovery or disclosure.
+        Backup copies may remain for a limited period under established backup retention procedures.
+        </p>
+
+        <!-- SECTION 16 -->
+        <h2 id="section-16">16. Business Continuity</h2>
+        <p>GYC aims to maintain reasonable operational arrangements to minimise disruption caused by infrastructure failures, security incidents or other unexpected events.</p>
+        <p>Business continuity measures may include:</p>
+        <ul>
+            <li>Backup infrastructure or recovery arrangements where appropriate.</li>
+            <li>Data restoration procedures.</li>
+            <li>Access to essential operational records.</li>
+            <li>Incident communication procedures.</li>
+            <li>Recovery prioritisation for critical services.</li>
+        </ul>
+        <p>The recovery approach will depend on the nature and severity of the disruption.</p>
+
+        <!-- SECTION 17 -->
+        <h2 id="section-17">17. User Responsibilities</h2>
+        <p>Users accessing GYC websites, portals and services are expected to:</p>
+        <ul>
+            <li>Use strong and unique passwords.</li>
+            <li>Keep login credentials confidential.</li>
+            <li>Avoid accessing accounts from untrusted devices.</li>
+            <li>Log out after using shared devices.</li>
+            <li>Avoid clicking suspicious links or downloading unknown attachments.</li>
+            <li>Inform GYC about suspected unauthorised account access.</li>
+            <li>Provide accurate information when reporting security concerns.</li>
+        </ul>
+        <p>Users should not attempt to access, test, modify or interfere with systems or information without proper authorisation.</p>
+
+        <!-- SECTION 18 -->
+        <h2 id="section-18">18. Security Policy Review and Updates</h2>
+        <p>GYC may periodically review and update this policy to reflect:</p>
+        <ul>
+            <li>Changes in technology and infrastructure.</li>
+            <li>New services and integrations.</li>
+            <li>Security risks and vulnerabilities.</li>
+            <li>Operational improvements.</li>
+            <li>Changes in applicable laws and regulations.</li>
+            <li>Relevant third-party platform requirements.</li>
+        </ul>
+        <p>The updated version will be published on GYC's website with a revised Last Updated date.</p>
+
+
+        <!-- SECTION 19 -->
+        <h2 id="section-19">19. Legal and Regulatory Compliance</h2>
+        <p>GYC intends to maintain appropriate information security practices in accordance with applicable Indian laws and regulations, including relevant provisions of:</p>
+        <ul>
+            <li>Information Technology Act, 2000.</li>
+            <li>Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, to the extent applicable.</li>
+            <li>Digital Personal Data Protection Act, 2023, and applicable rules and commencement notifications.</li>
+            <li>Other applicable cybersecurity, privacy and contractual requirements.</li>
+        </ul>
+        <p>Where applicable, GYC will also consider relevant third-party platform security and data protection requirements.</p>
+
+        <!-- SECTION 20 -->
+        <h2 id="section-20">20. Contact Information</h2>
+        <p>For information security questions, suspected vulnerabilities or security incidents, contact:</p>
+        <p><strong>GETYOUCOLLAB (GYC)</strong></p>
+        <p><strong>Legal structure:</strong>Partnership firm operating under a partnership deed</p>
+        <p><strong>Legal / Firm Name:</strong>GETYOUCOLLAB (GYC)</p>
+        <p><strong>Security / Privacy Email:</strong>getyoucollab@gmail.com</p>
+        <p><strong>Principal Business Address:</strong>Room no.11, Sadguru Sai Soc. Singh Estate, Thakur Village, Kandivali(E), Mumbai-400101</p>
+        <p><strong>Authorised Security Contact:</strong>Roshan Yadav</p>
+        
     </div>
   </main>
 
-  <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500">
-    &copy; 2026 GetYouCollab (GYC). All rights reserved.
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 GetYouCollab (GYC). All rights reserved.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="/privacy-policy" class="text-[#1749E8] font-semibold">Privacy Policy</a>
+        <a href="/security-policy" class="hover:text-[#1749E8] transition">Security Policy</a>
+        <a href="/terms-of-service" class="hover:text-[#1749E8] transition">Terms of Service</a>
+        <a href="/subscription-policy" class="hover:text-[#1749E8] transition">Subscription Policy</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
